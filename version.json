@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "build": 5,
+  "version": "1.4.1",
+  "build": 6,
   "url": "https://github.com/llzatar/fire-race-app/releases/latest/download/FireRace.apk",
-  "notes": "شكل جديد للقائمة والأزرار وعداد السرعة، وتنبيه لما ينزل تحديث."
+  "notes": "أيقونة جديدة للعبة وانترو جديد."
 }
