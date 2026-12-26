@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "build": 7,
+  "version": "1.6.0",
+  "build": 8,
   "url": "https://github.com/llzatar/fire-race-app/releases/latest/download/FireRace.apk",
-  "notes": "سيارة جديدة: تويوتا يارس، و10 ألوان تختار منها لسيارتك."
+  "notes": "زر تفحيط، مرحلة جديدة «خط الصحراء»، تكتب اسمك، واليارس أوضح."
 }
